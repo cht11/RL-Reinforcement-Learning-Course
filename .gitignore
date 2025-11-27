@@ -1,0 +1,87 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+env/
+ENV/
+rl_env/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# PyTorch
+*.pth
+*.pt
+
+# TensorBoard
+logs/
+tensorboard_logs/
+runs/
+
+# Stable-Baselines3
+models/
+saved_models/
+*.zip
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+.directory
+
+# Temporary files
+*.log
+*.tmp
+tmp/
+temp/
+
+# Videos and images
+videos/
+*.mp4
+*.gif
+*.png
+*.jpg
+*.jpeg
+
+# Data
+data/
+*.csv
+*.pkl
+*.pickle
+
+# Miscellaneous
+.cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+UPLOAD_GUIDE.md
+cursor_RL_course.md
+/home/CHT/malAE/baseRL2/PROJECT_OUTLINE.md
